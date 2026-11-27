@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024" role="img" aria-label="SmartTrack">
+  <rect width="1024" height="1024" rx="230" fill="#1769aa"/>
+  <path d="M512 150C380 150 280 250 280 378c0 160 190 330 232 466 42-136 232-306 232-466 0-128-100-228-232-228Z" fill="#fff"/>
+  <circle cx="512" cy="378" r="104" fill="#1769aa"/>
+  <circle cx="512" cy="378" r="44" fill="#16834a"/>
+  <path d="M300 800q212 110 424 0" fill="none" stroke="#16834a" stroke-width="40" stroke-linecap="round"/>
+</svg>
